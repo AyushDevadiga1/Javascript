@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color:beige;font-size:15px">
+    <form action="index.php" method="POST" enctype="multipart/form-data">
+        <label for="username">username</label>
+        <input type="text" id="username" placeholder="enter your username"required minlength="8" maxlength="12">
+        <br>
+        <label for="pass1">password</label>
+        <input type="password" id="pass1" placeholder="1#letter" minlength="6" maxlength="6" required>
+        <br>
+        <label for="em1">email</label>
+        <input type="email" id="em1" placeholder="name@gmail.com" maxlength="20">
+        <br>
+        <label for="tel1">phone no.</label>
+        <input type="tel" id="tel1" placeholder="(+91) 12345 67890" required maxlength="10" pattern="[0-9]{10}">
+        <br>
+        <label for="bday">birthdate</label>
+        <input type="date" id="bday" required>
+        <br>
+        <label for="quan1">Quantity</label>
+        <input type="number" id="quan1" min="0" max="25" value="0">
+        <br>
+        <label for="Gender">Gender: </label>
+        <label for="male">MALE</label>
+        <input type="radio" id="male" value="male" name="gender">
+        <label for="female">FEMALE</label>
+        <input type="radio" id="female" value="female" name="gender">
+        <label for="transgender">Transgender</label>
+        <input type="radio" id="transgender" value="transgender" name="gender">
+        <br>
+        <label for="pay1">Payment</label>
+        <select id="pay1">
+            <option value="visa">VISA</option>
+            <option value="giftcards">GIFTCARDS</option>
+            <option value="cash">CASH</option>
+        </select>
+        <br>
+        <label for="sub">subsribed? </label>
+        <input type="checkbox" id="sub">
+        <br>
+        <label for="comment">comments: </label>
+        <textarea id="comment" rows="3" cols="25" placeholder="enter a comment"></textarea>
+        <br>
+        <label for="file1">files: </label>
+        <input type="file" id="file1" accept="image/jpeg">
+        <br>
+        <input type="reset">
+        <input type="submit">
+    </form>
+</body>
+</html>
